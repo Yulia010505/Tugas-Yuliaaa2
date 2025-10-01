@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yuliaaaa</title>
+</head>
+<body>
+    <h1>Formulir Pemesanan Tiket Pesawat</h1>
+
+    <fieldset>
+        <legend>Informasi Penumpang</legend>
+        <label for="nama">Nama Lengkap:</label><br>
+        <input type="text" id="nama" name="nama"><br><br>
+
+        <label for="identitas">Nomor Identitas (KTP/Paspor):</label><br>
+        <input type="text" id="identitas" name="identitas"><br><br>
+
+        <label for="jenis_kelamin">Jenis Kelamin:</label><br>
+        <select id="jenis_kelamin" name="jenis_kelamin">
+            <option value="laki-laki">Laki-laki</option>
+            <option value="perempuan">Perempuan</option>
+        </select><br><br>
+        <label for="email">Alamat Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="telepon">Nomor Telepon:</label><br>
+        <input type="tel" id="telepon" name="telepon"><br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Informasi Penerbangan</legend>
+        <label for="keberangkatan">Bandara Keberangkatan:</label><br>
+        <select id="keberangkatan" name="keberangkatan">
+            <option value="SUB">Bandara internasional juanda(SUB)</option>
+            <option value="CGK">soekarno-hatta(CGK)</option>
+        </select><br><br>
+         <label for="tujuan">Bandara Tujuan:</label><br>
+        <select id="tujuan" name="tujuan">
+            <option value="SUB">Bandara internasional juanda(SUB)</option>
+            <option value="BTJ">bandara internasional sultan iskandar muda</option>
+        </select><br><br>
+
+        <label for="tanggal_berangkat">Tanggal Keberangkatan:</label><br>
+        <input type="date" id="tanggal_berangkat" name="tanggal_berangkat" value="2024-09-26"><br><br>
+
+        <label for="tanggal_pulang">Tanggal Kepulangan (opsional):</label><br>
+        <input type="date" id="tanggal_pulang" name="tanggal_pulang" value="2024-09-26"><br><br>
+         <label for="jumlah_penumpang">Jumlah Penumpang:</label><br>
+        <input type="number" id="jumlah_penumpang" name="jumlah_penumpang" value="1" min="1"><br><br>
+
+        <label for="kelas">Kelas Penerbangan:</label><br>
+        <select id="kelas" name="kelas">
+            <option value="ekonomi">Ekonomi</option>
+            <option value="bisnis">Bisnis</option>
+            <option value="first">First Class</option>
+        </select><br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Metode Pembayaran</legend>
+        <p>Pilih Metode Pembayaran:</p>
+        <input type="radio" id="kartu_kredit" name="pembayaran" value="kartu_kredit">
+        <label for="kartu_kredit">Kartu Kredit</label><br>
+         <input type="radio" id="transfer_bank" name="pembayaran" value="transfer_bank">
+        <label for="transfer_bank">Transfer Bank</label><br>
+
+        <input type="radio" id="e_wallet" name="pembayaran" value="e_wallet">
+        <label for="e_wallet">E-Wallet (GoPay, OVO, dll.)</label><br>
+    </fieldset>
+
+    <button type="submit">Pesan Tiket
+
+
+</body>
+</html>
